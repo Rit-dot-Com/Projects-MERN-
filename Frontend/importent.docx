@@ -1,0 +1,70 @@
+Tailwind = CSS generator
+PostCSS = processor (machine)
+Autoprefixer = helper (browser compatibility)
+
+1. What is tailwind.config.js?
+👉 It tells Tailwind which files to scan and how to customize styles.
+
+2. What is postcss.config.js?
+👉 It tells PostCSS which plugins (Tailwind, autoprefixer) to run.
+
+3. What is postcss?
+👉 It is a tool that processes CSS using plugins.
+
+4. What is autoprefixer?
+👉 It adds browser prefixes to make CSS work in all browsers.
+
+🧠 Ultra short memory trick
+
+👉 Tailwind config = what to scan
+👉 PostCSS config = what to run
+👉 PostCSS = processor
+👉 Autoprefixer = compatibility fix
+
+1. tailwind.config.js क्या करता है?
+
+👉 ये Tailwind का control panel है
+
+✅ 2. postcss.config.js क्या करता है?
+
+👉 ये pipeline setup है (processing tool)
+
+इसका काम:
+Tailwind plugin को run करना
+Autoprefixer को run करना
+पहले Tailwind run होगा
+फिर Autoprefixer
+
+✅ 3. postcss क्या है?
+
+👉 ये एक CSS processor engine है
+
+सोचो:
+
+तुम raw CSS देते हो
+ये plugins चलाता है
+final CSS output देता है
+✅ 4. autoprefixer क्या करता है?
+
+👉 ये CSS को browser compatible बनाता है
+
+Example:
+
+तुम लिखते हो:
+
+display: flex;
+
+👉 ये convert कर देता है:
+
+display: -webkit-flex;
+display: flex;
+
+👉 ताकि Chrome, Safari, old browsers सब में काम करे
+👉 Tailwind → CSS बनाता है
+👉 PostCSS → उसे process करता है
+👉 Autoprefixer → उसे safe बनाता है
+
+🎯 Real life analogy
+Tailwind = chef 👨‍🍳 (food बनाता है)
+PostCSS = kitchen 🏭 (process करता है)
+Autoprefixer = quality checker ✅
